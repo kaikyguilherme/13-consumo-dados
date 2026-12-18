@@ -1,0 +1,37 @@
+{
+  "usuarios": [
+    {
+      "nome": "Ana Silva",
+      "sobrenome": "Silva",
+      "email": "ana.silva@email.com",
+      "telefone": "(71) 99123-4567",
+      "idade": "21",
+      "id": "6ZgnMM5NDvM"
+    },
+    {
+      "nome": "Carlos Santos",
+      "sobrenome": "Santos",
+      "email": "carlos.santos@email.com",
+      "telefone": "(71) 99234-5678",
+      "idade": "43",
+      "id": "SrfSYxB4VwQ"
+    },
+    {
+      "nome": "Mariana Oliveira",
+      "sobrenome": "Oliveira",
+      "email": "mariana.oliveira@email.com",
+      "telefone": "(71) 98345-6789",
+      "idade": "28",
+      "id": "OW_fsryEBzU"
+    },
+    {
+      "nome": "Marta",
+      "sobrenome": "Mesquita",
+      "email": "marta@gmail.com",
+      "telefone": "713546321353",
+      "idade": "49",
+      "id": "mIxHXmzoogE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

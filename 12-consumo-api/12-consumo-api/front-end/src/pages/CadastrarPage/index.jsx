@@ -8,6 +8,7 @@ export default function CadastrarPage() {
   const [email, setEmail] = useState('')
   const [telefone, setTelefone] = useState('')
   const [idade, setIdade] = useState('')
+  const [estadocivil, setestadocivil] = useState('')
   const [mensagem, setMensagem] = useState('')
   const [erro, setErro] = useState('')
 
@@ -17,12 +18,14 @@ export default function CadastrarPage() {
     setErro('')
 
     try {
-      await api.post('/usuarios', { nome, sobrenome ,email, telefone, idade })
+
+      await api.post('/usuarios', { nome, sobrenome ,email, telefone, idade, estadocivil })
       setNome('')
       setSobreNome('')
       setEmail('')
       setTelefone('')
       setIdade('')
+      setestadocivil('')
       setMensagem('Usuário cadastrado com sucesso.')
     } catch (error) {
       console.error('Erro ao cadastrar usuário:', error)
@@ -89,6 +92,17 @@ export default function CadastrarPage() {
           required
           type='number'
           value={idade}
+        />
+        <label htmlFor='estadocivil'>Estado Civil</label>
+        <input
+          autoComplete='Sol'
+          id='estadocivil'
+          onChange={event => setestadocivil(event.target.value)}
+          placeholder='solteiro/casado/viuvo'
+          required
+          type='text'
+          value={estadocivil}
+
         />
 
         <button type='submit'>Cadastrar usuário</button>

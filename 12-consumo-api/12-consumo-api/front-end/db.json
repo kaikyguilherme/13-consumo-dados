@@ -6,6 +6,7 @@
       "email": "ana.silva@email.com",
       "telefone": "(71) 99123-4567",
       "idade": "21",
+      "estadocivil": "Solteiro",
       "id": "6ZgnMM5NDvM"
     },
     {
@@ -14,6 +15,7 @@
       "email": "carlos.santos@email.com",
       "telefone": "(71) 99234-5678",
       "idade": "43",
+      "estadocivil": "Solteiro",
       "id": "SrfSYxB4VwQ"
     },
     {
@@ -22,6 +24,7 @@
       "email": "mariana.oliveira@email.com",
       "telefone": "(71) 98345-6789",
       "idade": "28",
+      "estadocivil": "Casado",
       "id": "OW_fsryEBzU"
     },
     {
@@ -30,6 +33,7 @@
       "email": "marta@gmail.com",
       "telefone": "713546321353",
       "idade": "49",
+      "estadocivil": "Viuvo",
       "id": "mIxHXmzoogE"
     }
   ],

@@ -37,6 +37,7 @@ export default function UsuariosPage() {
               </span>
               <div className='usuario-info'>
                 <strong>{usuario.nome} {usuario.sobrenome}</strong> 
+                <a href={`mailto:${usuario.estadocivil}`}>{usuario.estadocivil}</a>
                 <a href={`mailto:${usuario.email}`}>{usuario.email}</a>
                 <a href={`mailto:${usuario.idade}`}>{usuario.idade}</a>
               </div>

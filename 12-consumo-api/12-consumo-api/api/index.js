@@ -15,7 +15,9 @@ const Usuarios = sequelize.define('Usuarios', {
     sobrenome: { type: DataTypes.STRING, allowNull: false },
     email: { type: DataTypes.STRING, allowNull: false },
     telefone: { type: DataTypes.STRING, allowNull: false },
-    idade: { type: DataTypes.INTEGER, allowNull: false }
+    idade: { type: DataTypes.INTEGER, allowNull: false },
+    estadocivil: {type: DataTypes.STRING, allowNull: false}
+
 
 })
 
@@ -28,8 +30,8 @@ const port = 5000
 // CADASTRAR UM NOVO USUÁRIO.
 api.post('/usuarios', async (req, res) => {
     try {
-        const { nome, sobrenome ,email, telefone, idade } = req.body
-        await Usuarios.create({ nome, sobrenome ,email, telefone, idade })
+        const { nome, sobrenome ,email, telefone, idade, estadocivil } = req.body
+        await Usuarios.create({ nome, sobrenome ,email, telefone, idade, estadocivil })
         res.status(201).json({ mensagem: 'Usuário cadastrado com sucessso!' })
     } catch (erro) {
         res.status(400).json({ mensagem: 'Erro ao cadastrar usuário.' })
